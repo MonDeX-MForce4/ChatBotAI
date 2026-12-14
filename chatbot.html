@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatBoxAI - Trợ lý tư vấn sinh viên</title>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <div class="brand-mark" title="Trợ lý tư vấn">🎓</div>
+        <button class="sidebar-icon-btn" id="toggleSidebarBtn" title="Thu gọn thanh bên" aria-label="Thu gọn hoặc mở thanh bên">☰</button>
+      </div>
+      <button class="new-chat-btn" id="newChatBtn"><span class="new-chat-icon">＋</span><span class="sidebar-label">Cuộc trò chuyện mới</span></button>
+      <div class="history-heading sidebar-label">Gần đây</div>
+      <div class="chat-list" id="chatList" aria-label="Danh sách cuộc trò chuyện"></div>
+      <div class="sidebar-lv1" id="sidebarLv1">
+        <button class="sidebar-lv1-question" id="suggestedQuestionButton" type="button">Khối lượng học tập của chương trình đào tạo</button>
+      </div>
+      <div class="sidebar-footer"><span class="profile-dot">SV</span><span class="sidebar-label">Tài khoản</span></div>
+    </aside>
+    <main class="main-panel" id="chatContainer">
+      <div data-include="components/header.html"></div>
+      <div data-include="components/messages.html"></div>
+      <div data-include="components/chat-input.html"></div>
+    </main>
+  </div>
+
+  <div class="account-modal-overlay" id="accountModal" hidden>
+    <section class="account-modal" role="dialog" aria-modal="true" aria-labelledby="accountModalTitle">
+      <button class="account-modal-close" id="closeAccountModal" type="button" aria-label="Đóng">×</button>
+      <div class="account-modal-avatar" id="accountModalAvatar">👤</div>
+      <h2 id="accountModalTitle">Thông tin tài khoản</h2>
+      <div class="account-info-list">
+        <div class="account-info-row"><span>Nickname</span><strong id="accountNickname">—</strong></div>
+        <div class="account-info-row"><span>Email</span><strong id="accountEmail">—</strong></div>
+        <div class="account-info-row"><span>UID</span><strong id="accountUid">—</strong></div>
+        <div class="account-info-row"><span>Ngày tạo tài khoản</span><strong id="accountCreatedAt">—</strong></div>
+      </div>
+      <button class="account-logout-btn" id="logoutButton" type="button">Đăng xuất</button>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+  <script src="load-components.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký - ChatBoxAI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-page">
+  <button class="auth-theme-toggle" id="authThemeBtn" type="button" aria-label="Chuyển chế độ sáng tối" title="Chuyển chế độ sáng tối">🌙</button>
+  <main class="auth-card">
+    <div class="auth-logo">🎓</div>
+    <h1>Tạo tài khoản</h1>
+    <p class="auth-subtitle">Đăng ký để sử dụng trợ lý tư vấn sinh viên</p>
+
+    <form id="registerForm">
+      <label for="nickname">Biệt danh</label>
+      <input id="nickname" type="text" placeholder="Tên hiển thị" maxlength="50" autocomplete="nickname" required>
+
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="Nhập email của bạn" autocomplete="email" required>
+
+      <label for="password">Mật khẩu</label>
+      <input id="password" type="password" placeholder="Ít nhất 6 ký tự" minlength="6" autocomplete="new-password" required>
+
+      <label for="confirmPassword">Xác nhận mật khẩu</label>
+      <input id="confirmPassword" type="password" placeholder="Nhập lại mật khẩu" minlength="6" autocomplete="new-password" required>
+
+      <button id="registerButton" class="auth-submit" type="submit">Đăng ký</button>
+      <p id="authMessage" class="auth-message" role="alert"></p>
+    </form>
+
+    <p class="auth-switch">Đã có tài khoản? <a href="index.html">Đăng nhập</a></p>
+  </main>
+  <script src="auth-theme.js"></script>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
